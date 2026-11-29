@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fogoncito — Hamburguesería artesanal</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
 </head>
 <body>
 
@@ -23,30 +24,60 @@
     </header>
 
     <main>
-        <section class="hero" aria-labelledby="titulo-bienvenida">
-            <div class="hero-iconos" aria-hidden="true">🔥 🔥 🔥</div>
-            <h1 class="hero-titulo">FOGONCITO</h1>
-            <p class="hero-subtitulo">HAMBURGUESERÍA ARTESANAL</p>
-            <h2 id="titulo-bienvenida" style="display:none;">Bienvenida</h2> <!-- Oculto para lectores de pantalla -->
-            <p class="hero-descripcion">
-                Elegí tu hamburguesa, personalizá tu pedido y nosotros lo preparamos con fuego.
-                Somos la opción ideal para los amantes de la comida hecha a la parrilla.
-            </p>
-        </section>
+    <!-- Mensajes de confirmación (Requisito 10) -->
+    <div id="mensaje-global" class="mensaje-exito" style="display: none; margin: 20px 40px;"></div>
 
-        <section aria-labelledby="titulo-para-quien" style="text-align: center; padding: 20px;">
-            <h2 id="titulo-para-quien" style="font-family: var(--fuente-titulo); margin-bottom: 10px;">¿Para quién es?</h2>
-            <p>Para familias, amigos y todos los que quieran pedir comida rica sin vueltas.</p>
-        </section>
+    <!-- FORMULARIO DE ALTA / EDICIÓN -->
+    <section class="checkout-container" style="margin-top: 20px;">
+        <h2 id="titulo-form" class="titulo-pagina" style="font-size: 2rem;">Agregar Producto</h2>
+        
+        <form id="form-producto">
+            <!-- Input oculto para saber si estamos editando o creando -->
+            <input type="hidden" id="producto-id" name="producto-id">
 
-        <section aria-labelledby="titulo-accion" style="text-align: center; padding: 20px 20px 60px;">
-            <h2 id="titulo-accion" style="font-family: var(--fuente-titulo);">¿Listo para comer?</h2>
-            <p style="margin-bottom: 20px;">Armá tu pedido en menos de dos minutos.</p>
-            <a href="pages/pedido.html" class="btn-agregar" style="display: inline-block; text-decoration: none; font-size: 1.2rem;">
-                🛒 Hacer mi pedido
-            </a>
-        </section>
-    </main>
+            <div class="campo">
+                <label for="nombre">Nombre del producto *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej: Hamburguesa Triple">
+                <!-- Mensaje de error individual -->
+                <span id="error-nombre" class="mensaje-error" style="display: none;"></span>
+            </div>
+
+            <div class="campo">
+                <label for="precio">Precio *</label>
+                <input type="number" id="precio" name="precio" required min="1" placeholder="Ej: 4500">
+                <span id="error-precio" class="mensaje-error" style="display: none;"></span>
+            </div>
+
+            <div class="campo">
+                <label for="categoria">Categoría *</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="">Seleccioná una opción</option>
+                    <option value="Promociones">Promociones</option>
+                    <option value="Hamburguesas">Hamburguesas</option>
+                    <option value="Bebidas">Bebidas</option>
+                </select>
+                <span id="error-categoria" class="mensaje-error" style="display: none;"></span>
+            </div>
+
+            <button type="submit" id="btn-submit" class="btn-agregar" style="width: 100%;">Guardar Producto</button>
+            <button type="button" id="btn-cancelar" class="btn-filtro" style="display: none; width: 100%; margin-top: 10px;">Cancelar Edición</button>
+        </form>
+    </section>
+
+    <!-- LISTADO Y FILTRO -->
+    <section style="padding: 40px;">
+        <h2 class="titulo-pagina" style="font-size: 2rem;">Listado de Productos</h2>
+
+        <!-- Buscador (Requisito 9) -->
+        <div class="campo" style="margin-bottom: 30px; max-width: 400px;">
+            <label for="buscador">Buscar producto:</label>
+            <input type="search" id="buscador" name="buscador" placeholder="Ej: hamburguesa, coca...">
+        </div>
+
+        <!-- Acá JS va a inyectar las tarjetas -->
+        <div class="grilla-productos" id="contenedor-productos"></div>
+    </section>
+</main>
 
     <footer>
         <p style="text-align: center; padding: 20px; color: var(--texto-gris);">© 2025 Fogoncito — Hamburguesería artesanal</p>

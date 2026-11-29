@@ -37,3 +37,13 @@ A continuación se muestran las capturas de la aplicación en escritorio y en m�
 
 1. Clonar el repositorio.
 2. Abrir el archivo `index.html` en el navegador (o usar la extensión Live Server en VS Code).
+## 📸 Capturas de funcionalidad (Etapa 4)
+
+**Validación de formulario**
+![Error de validación](capturas/error-validacion.png)
+
+**Alta de producto exitosa**
+![Alta exitosa](capturas/mensaje-exito.png)
+
+**Búsqueda y filtrado**
+![Búsqueda filtrada](capturas/filtro.png)

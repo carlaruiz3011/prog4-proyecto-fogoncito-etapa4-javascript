@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fogoncito — Hamburguesería artesanal</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon" aria-hidden="true">🔥</span>
+            <h1>FOGONCITO</h1>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html" class="nav-link" aria-current="page">Inicio</a></li>
+                <li><a href="pages/menu.html" class="nav-link">Menú</a></li>
+                <li><a href="pages/pedido.html" class="btn-header">🛒 Mi pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="titulo-bienvenida">
+            <div class="hero-iconos" aria-hidden="true">🔥 🔥 🔥</div>
+            <h1 class="hero-titulo">FOGONCITO</h1>
+            <p class="hero-subtitulo">HAMBURGUESERÍA ARTESANAL</p>
+            <h2 id="titulo-bienvenida" style="display:none;">Bienvenida</h2> <!-- Oculto para lectores de pantalla -->
+            <p class="hero-descripcion">
+                Elegí tu hamburguesa, personalizá tu pedido y nosotros lo preparamos con fuego.
+                Somos la opción ideal para los amantes de la comida hecha a la parrilla.
+            </p>
+        </section>
+
+        <section aria-labelledby="titulo-para-quien" style="text-align: center; padding: 20px;">
+            <h2 id="titulo-para-quien" style="font-family: var(--fuente-titulo); margin-bottom: 10px;">¿Para quién es?</h2>
+            <p>Para familias, amigos y todos los que quieran pedir comida rica sin vueltas.</p>
+        </section>
+
+        <section aria-labelledby="titulo-accion" style="text-align: center; padding: 20px 20px 60px;">
+            <h2 id="titulo-accion" style="font-family: var(--fuente-titulo);">¿Listo para comer?</h2>
+            <p style="margin-bottom: 20px;">Armá tu pedido en menos de dos minutos.</p>
+            <a href="pages/pedido.html" class="btn-agregar" style="display: inline-block; text-decoration: none; font-size: 1.2rem;">
+                🛒 Hacer mi pedido
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p style="text-align: center; padding: 20px; color: var(--texto-gris);">© 2025 Fogoncito — Hamburguesería artesanal</p>
+    </footer>
+
+</body>
+</html>

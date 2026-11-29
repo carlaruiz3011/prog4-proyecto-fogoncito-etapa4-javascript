@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú — Fogoncito</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon" aria-hidden="true">🔥</span>
+            <h1>FOGONCITO</h1>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="menu.html" class="nav-link" aria-current="page">Menú</a></li>
+                <li><a href="pedido.html" class="btn-header">🛒 Mi pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="filtros">
+            <button class="btn-filtro activo">🍟 PROMOCIONES</button>
+            <button class="btn-filtro">🍔 MENÚ COMPLETO</button>
+            <button class="btn-filtro">🥤 BEBIDAS</button>
+        </div>
+
+        <section aria-labelledby="titulo-productos">
+            <h2 id="titulo-productos">Nuestro Menú</h2>
+
+            <!-- Campo de búsqueda -->
+            <div class="campo" style="margin-bottom: 30px; max-width: 400px;">
+                <label for="buscar-producto">Buscar producto:</label>
+                <input type="search" id="buscar-producto" name="buscar-producto" placeholder="Ej: cheddar, doble, papas...">
+            </div>
+
+            <div class="grilla-productos">
+                <article>
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Hamburguesa clásica con lechuga, tomate y queso cheddar">
+                    <h3>Hamburguesa Clásica</h3>
+                    <p>Medallón de carne, lechuga, tomate, cebolla y queso cheddar.</p>
+                    <div class="precio-y-boton">
+                        <span class="precio">$ 3.500</span>
+                        <button class="btn-agregar">Agregar</button>
+                    </div>
+                </article>
+
+                <article>
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3ec50c3f?auto=format&fit=crop&w=500&q=80" alt="Hamburguesa doble con dos medallones y cheddar derretido">
+                    <h3>Hamburguesa Doble Cheddar</h3>
+                    <p>Doble medallón, doble cheddar, panceta y salsa especial.</p>
+                    <div class="precio-y-boton">
+                        <span class="precio">$ 4.800</span>
+                        <button class="btn-agregar">Agregar</button>
+                    </div>
+                </article>
+
+                <article>
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="Porción de papas rústicas con cáscara y perejil">
+                    <h3>Papas Rústicas</h3>
+                    <p>Papas con cáscara, condimentadas con romero y sal marina.</p>
+                    <div class="precio-y-boton">
+                        <span class="precio">$ 2.200</span>
+                        <button class="btn-agregar">Agregar</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p style="text-align: center; padding: 20px; color: var(--texto-gris);">© 2025 Fogoncito — Hamburguesería artesanal</p>
+    </footer>
+
+</body>
+</html>

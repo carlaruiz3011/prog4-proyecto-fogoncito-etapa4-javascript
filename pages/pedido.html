@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi pedido — Fogoncito</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon" aria-hidden="true">🔥</span>
+            <h1>FOGONCITO</h1>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                <li><a href="menu.html" class="nav-link">Menú</a></li>
+                <li><a href="pedido.html" class="btn-header" aria-current="page">🛒 Mi pedido</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="checkout-container">
+        <section aria-labelledby="titulo-listado-pedido">
+            <h2 id="titulo-listado-pedido" class="titulo-pagina">Tu Pedido</h2>
+            
+            <div class="item-carrito">
+                <div class="item-info">
+                    <h3>Hamburguesa Doble Cheddar</h3>
+                    <p>Sin cebolla</p>
+                </div>
+                <div class="item-controles">
+                    <button class="btn-cantidad">-</button>
+                    <span>1</span>
+                    <button class="btn-cantidad sumar">+</button>
+                </div>
+                <div class="item-precio">$ 4.800</div>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-form-pedido">
+            <h3 id="titulo-form-pedido" class="seccion-titulo">Datos de entrega</h3>
+            
+            <form action="#" method="post">
+                <div class="campo">
+                    <label for="nombre-cliente">Nombre y apellido *</label>
+                    <input type="text" id="nombre-cliente" name="nombre-cliente" required placeholder="Tu nombre completo">
+                </div>
+
+                <div class="campo">
+                    <label for="email-cliente">Correo electrónico *</label>
+                    <input type="email" id="email-cliente" name="email-cliente" required placeholder="tu@email.com">
+                </div>
+
+                <div class="campo">
+                    <label for="telefono-cliente">Teléfono *</label>
+                    <input type="tel" id="telefono-cliente" name="telefono-cliente" required placeholder="11 2345 6789">
+                </div>
+
+                <div class="campo">
+                    <label for="fecha-entrega">Fecha de entrega *</label>
+                    <input type="date" id="fecha-entrega" name="fecha-entrega" required>
+                </div>
+
+                <div class="campo">
+                    <label for="direccion-entrega">Dirección de entrega *</label>
+                    <input type="text" id="direccion-entrega" name="direccion-entrega" required placeholder="Calle, número, piso">
+                </div>
+
+                <button type="submit" class="btn-confirmar">Confirmar pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p style="text-align: center; padding: 20px; color: var(--texto-gris);">© 2025 Fogoncito — Hamburguesería artesanal</p>
+    </footer>
+
+</body>
+</html>
